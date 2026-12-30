@@ -6,3 +6,27 @@ backup/
 .vs/
 bin/
 obj/
+
+# Local credentials and private runtime data
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.token
+*.secret
+credentials.local.json
+secrets.local.json
+*.session
+*.session-journal
+*.session-wal
+*.session-shm
+*.snk
+*.p7b
+*.user
+*.suo
